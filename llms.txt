@@ -1,0 +1,76 @@
+# Galluvinchia
+
+> An original high-fantasy world for tabletop roleplaying games and comics, created by The Bun Cult in Sweden. Its gods were once mortal, souls are reborn, and it is part of a universe woven from worlds and stars.
+
+Galluvinchia is a high-fantasy world of legends and secrets. Its gods were once mortal students who slew the primordials and inherited their power; its universe is a tapestry of many worlds and stars; souls are reborn through the Neverender. It is played with fifth-edition (5e) rules.
+
+## What makes it different
+- **Gods who were once mortal**: The gods of Galluvinchia came out of its academies, slew the primordials and inherited their power. They still have families, loves and grudges, and they walk among mortals.
+- **A tapestry of worlds and stars**: Galluvinchia is a single thread in the universe. The Tarnished Star rules over many worlds, her abyss walkers cross from realm to realm, and a lost academy once studied infinite travels.
+- **Souls that are reborn**: The dead descend to the Neverender and are born again. Brenadette gave up sleep so the cycle never stops, and in Lorda Gorda the light of souls illuminates the city.
+- **Faith without gods**: Many pray to no god at all, but to the Light: no temples, no clergy, no origin myth. A faith that asks more of its followers than the gods do.
+- **Peoples of its own**: Felinfolk, centaurs, minotaurs and fauns fill the streets instead of dwarves and orcs, and the elves are little more than a legend. Cities of painted tiles, wine and lighthouses, cooking contests included.
+- **Legends that were actually played**: The world was born over 100+ sessions with 40+ players. It is written and illustrated by hand, with no generative AI art, played in the book and read in the comic.
+
+## History
+- **Age of the Giants**: Giants carve the coasts and cliffs, and Salgu raises An'Ramoda as a sanctuary for humans, centaurs and minotaurs.
+- **Age of the Primordials**: The primordials go mad and call down a marble asteroid. From the impact rises the island of the Lady of Marmaros.
+- **Age of the Gods**: Heroes from the academies, armed in the forges of Carbohyrr, slay the primordials and take their place as gods.
+- **Today · year 1802**: Peace under the Pax Aremedia… for now. Old threats stir at the edges of the known world.
+
+## Products
+- [Fables of Galluvinchia: The Jewel of Evergrowth (English hardcover)](https://www.thebuncult.com/products/fables-of-galluvinchia-the-jewel-of-evergrowth): complete 5e setting with a starter adventure for levels 1–5.
+- [Fábulas de Galluvinchia: La Joya Siemprecreciente (Spanish hardcover)](https://www.thebuncult.com/products/fabulas-de-galluvinchia-la-joya-siemprecreciente)
+- [PDF on DriveThruRPG](https://www.drivethrurpg.com/en/product/561689/fables-of-galluvinchia-the-jewel-of-evergrowth)
+- [Santiago: Chronicles of Galluvinchia (comic, Webtoon)](https://www.webtoons.com/en/canvas/santiago-chronicles-of-galluvinchia/list?title_no=1179047): a dark-fantasy comic, one episode a month.
+
+## Explore
+- [Interactive map and legends (English)](https://galluvinchia.com/)
+- [Mapa interactivo y leyendas (Español)](https://galluvinchia.com/es/)
+- [The Bun Cult shop](https://www.thebuncult.com/)
+- [Discord](https://discord.gg/94khqNMdzT)
+
+## FAQ
+- **What is Galluvinchia?** An original high-fantasy world for tabletop roleplaying games and comics, created by The Bun Cult in Sweden. Its gods were once mortal, souls are reborn, and it is part of a universe woven from worlds and stars.
+- **How is it different from the Forgotten Realms or Middle-earth?** Here the gods are not distant beings: they were students who slew the primordials and inherited their power. Instead of dwarves and orcs there are felinfolk, centaurs, minotaurs and fauns, the elves are nearly a legend, souls are reborn through the Neverender, and the universe is open to other worlds.
+- **Can I play it with D&D 5e rules?** Yes. Fables of Galluvinchia is a complete fifth-edition setting with a starter adventure, The Jewel of Evergrowth, for levels 1 to 5. It is available in hardcover and as a PDF on DriveThruRPG.
+- **Is there a Spanish edition?** Yes. Fábulas de Galluvinchia: La Joya Siemprecreciente is the Spanish edition, translated with the official Spanish 5e terminology.
+- **Where can I read the comic?** Santiago releases a new episode every month on Webtoon, with early access on Patreon and a discussion of each episode on Discord.
+- **Who creates Galluvinchia?** Alejandro Pérez-Ordoyo, who writes and illustrates the world, together with The Bun Cult, a two-person independent studio in Sweden. All of the art is handmade.
+
+## Places
+- **East of Galluvinchia** (region): Mostly unknown lands. The arid Breath of Sand desert stretches endlessly, hiding ancient ruins and the last oasis kept alive by the Horangi family.
+- **West of Galluvinchia** (region): Dense forests and coastlines. Home of most of the population, living under the safety of Pax Aremedia.
+- **North of Galluvinchia** (region): Cold mountains and giant territories. Ice Peak looms over the lands.
+- **The Lord of Carbohyrr** (city): A mountain fortress famous for its blacksmiths and hot springs.
+- **An'Ramoda** (city): Walled city in the north, home of the mightiest army in Galluvinchia, led by the strong will of Aremedia.
+- **Lady of Marmaros** (city): City of mages and arcane power, home to the Academy of Magic Wonders.
+- **Lorda Gorda** (city): Island fortress mainly inhabited by felinfolk, famous for the pink crystals that light up the city.
+- **Jewel of Evergrowth** (town): A hamlet growing under the shade of the First Tree with the help of Leeve. The book's adventure starts here, for levels 1 to 5.
+- **An'Zulejosh** (town): Main coastal port at the north of Galluvinchia. A city of trade and mosaic tiles, connected to the Quick Maria's last voyage.
+- **Doormi** (town): City blessed by Morphia and home to the Academy of Magic Waves and Dreams.
+- **Lakobordo** (town): Hub of commerce between the different cities at the center of Galluvinchia.
+- **Montebordo** (town): Small hamlet full of pagans, quite remote nowadays.
+- **Rivaborda** (town): A town of woodworkers and cheese makers, the perfect place to hide for a while.
+- **Pharoes** (town): The port-city of the south, with as many fishermen as followers of Brenadette.
+- **Hunter's Den** (poi): Base of Huntmaster Rachel Tempiras, one hour from the Jewel. She recently lost her brother to the spider caves nearby.
+- **Feles Miles' House** (poi): Hidden deep in the forest, a huge library smelling of incense and a retired adventurer.
+- **Silver Mines** (poi): Recently opened and bringing growth to the island, there is something stirring in its walls.
+- **The First Forest** (poi): The forest that grows around the First Tree. Its depths hold more than they show.
+- **Breath of Sand** (poi): A small community living in the last remains of green in this sea of sand.
+- **Ice Peak** (poi): Home of winter. House of giants.
+- **Aurora Densasilva** (poi): The impenetrable and twisted eternal forest.
+- **Ourobolis** (poi): The sea around it turned purple when the primordial snake was vanquished.
+- **The Mist** (poi): The origin of the legend of the elves.
+- **Ozan Tizuki** (poi): Once the seat of elven civilization.
+- **Ruins of Everaisle** (poi): Ruins of what seems to have been a church, a cathedral, a town hall or an academy.
+- **Picarosh** (poi): The town of gastronomy, with the tastiest monthly contests.
+- **Craikov** (poi): The port of An'Ramoda.
+- **Saint Erensburgh** (poi): Popular town for its underground gardens.
+- **Tanishia** (poi): The best wine comes from Tanishia.
+- **Gretscznievlycov** (poi): Windmills and golden hills.
+- **A remote island** (poi): Few people, a lot of sea and, for a while, no sheriff.
+
+Created by Alejandro Pérez-Ordoyo and The Bun Cult AB (Sweden). Handmade art, no generative AI.
+
+Spanish version / versión en español: https://galluvinchia.com/es/llms.txt
