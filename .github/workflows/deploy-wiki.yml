@@ -1,4 +1,4 @@
-name: Deploy Wiki
+name: Deploy site
 
 on:
   push:
@@ -14,20 +14,6 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-          cache: pip
-          cache-dependency-path: requirements-wiki.txt
-
-      - name: Install dependencies
-        run: pip install -r requirements-wiki.txt
-
-      - name: Build wiki
-        run: mkdocs build
 
       - name: Prepare deployment directory
         run: |
@@ -39,6 +25,7 @@ jobs:
             ! -name '.gitignore' \
             ! -name 'CNAME' \
             ! -name '*.md' \
+            ! -name '*.py' \
             -exec cp {} _deploy/ \;
           # Copy root-level subdirectories (excluding internal ones)
           find . -maxdepth 1 -type d \
@@ -47,10 +34,13 @@ jobs:
             ! -name '.github' \
             ! -name 'wiki-docs' \
             ! -name 'wiki-site' \
+            ! -name 'overrides' \
+            ! -name 'shopify' \
             ! -name '_deploy' \
             -exec cp -r {} _deploy/ \;
-          # Place the built wiki at /wiki/
-          cp -r wiki-site _deploy/wiki
+          # The old wiki is retired: /wiki/ now redirects to the home page
+          mkdir -p _deploy/wiki
+          cp 404.html _deploy/wiki/index.html
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
